@@ -70,26 +70,7 @@ const parikshita = {
 
 <br/>
 
-## 📊 The Numbers
 
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=paribhoge123&show_icons=true&theme=radical&hide_border=true&count_private=true&border_radius=10" height="165"/>
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=paribhoge123&theme=radical&hide_border=true&border_radius=10" height="165"/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=paribhoge123&layout=compact&theme=radical&hide_border=true&border_radius=10" height="180"/>
-
-</div>
-
-<br/>
-
-## 🏆 Trophy Cabinet
-
-<div align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=paribhoge123&theme=radical&no-frame=true&row=1&column=6" />
-</div>
-
-<br/>
 
 ## 📈 Contribution Activity
 
