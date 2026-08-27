@@ -1,108 +1,128 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Parikshita%20Bhoge&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Full%20Stack%20Developer%20%7C%20Nagpur,%20India&descAlignY=55&descSize=18" width="100%"/>
+```
+██████╗  █████╗ ██████╗ ██╗██╗  ██╗███████╗██╗  ██╗██╗████████╗ █████╗ 
+██╔══██╗██╔══██╗██╔══██╗██║██║ ██╔╝██╔════╝██║  ██║██║╚══██╔══╝██╔══██╗
+██████╔╝███████║██████╔╝██║█████╔╝ ███████╗███████║██║   ██║   ███████║
+██╔═══╝ ██╔══██║██╔══██╗██║██╔═██╗ ╚════██║██╔══██║██║   ██║   ██╔══██║
+██║     ██║  ██║██║  ██║██║██║  ██╗███████║██║  ██║██║   ██║   ██║  ██║
+╚═╝     ╚═╝  ╚═╝╚═╝  ╚═╝╚═╝╚═╝  ╚═╝╚══════╝╚═╝  ╚═╝╚═╝   ╚═╝   ╚═╝  ╚═╝
+```
 
-</div>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&pause=1200&color=39FF14&background=0D1117&center=true&vCenter=true&width=650&lines=guest%40paribhoge123%3A~%24+whoami;%3E+Full+Stack+Developer+based+in+Nagmpur%2C+India;guest%40paribhoge123%3A~%24+status;%3E+Currently+interning+%7C+Open+to+opportunities" alt="terminal typing" />
 
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=F72585&center=true&vCenter=true&width=600&lines=console.log(%22Building+something+great%22)%3B;Currently+interning+%26+leveling+up+%F0%9F%9A%80;MERN+%2B+SQL+%2B+DSA+%2B+AI;Turning+coffee+into+code+%E2%98%95" alt="Typing SVG" />
 </div>
 
 <br/>
 
-```javascript
-const parikshita = {
-    role: "Full Stack Developer",
-    location: "Nagpur, Maharashtra, India",
-    currentlyDoing: "Internship — building real-world projects",
-    stack: {
-        frontend: ["React", "JavaScript", "TypeScript", "HTML", "CSS"],
-        backend: ["Node.js", "Express.js"],
-        database: ["MongoDB", "MySQL", "PostgreSQL"],
-        exploring: ["DSA", "AI/ML basics"]
-    },
-    philosophy: "Do something great, and actually put the work in.",
-    funFact: "Still debugging life, one console.log at a time 😄"
-};
+```bash
+guest@paribhoge123:~$ cat about.txt
+```
+```
+Full Stack Developer from Nagpur, Maharashtra, India.
+Currently interning and building real, working software —
+not just tutorial projects.
+
+Philosophy: do something great, and actually put in the work.
+```
+
+```bash
+guest@paribhoge123:~$ cat mission.log
+```
+```
+[LEARNING]  Data Structures & Algorithms — daily practice
+[LEARNING]  AI / ML fundamentals — understanding what's under the hood
+[BUILDING]  Full-stack projects end to end, frontend to database
+[STATUS]    Internship in progress — shipping real features
 ```
 
 <br/>
 
-## 🧭 What I'm Up To
+## 📦 stack.json
 
+```json
+{
+  "frontend": {
+    "core": ["JavaScript", "TypeScript", "HTML5", "CSS3"],
+    "framework": ["React"]
+  },
+  "backend": {
+    "runtime": "Node.js",
+    "framework": "Express.js"
+  },
+  "database": ["MongoDB", "MySQL", "PostgreSQL"],
+  "currentlyExploring": ["Data Structures & Algorithms", "AI/ML basics"],
+  "editor": "VS Code",
+  "versionControl": ["Git", "GitHub"]
+}
 ```
-📌 Interning as a Full Stack Developer — shipping real features, not just tutorials
-📌 Sharpening problem-solving through DSA, one problem at a time
-📌 Dipping into AI/ML to understand what's under the hood
-📌 Building MERN projects end-to-end — frontend to database
-```
-
-<br/>
-
-## 🧰 Tech Arsenal
-
-<table>
-<tr>
-<td valign="top" width="50%">
-
-**Frontend**
-
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react" />
-
-**Backend & Database**
-
-<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,postgresql" />
-
-</td>
-<td valign="top" width="50%">
-
-**Tools & Currently Learning**
-
-<img src="https://skillicons.dev/icons?i=git,github,py" />
-
-**Problem Solving**
-
-`Data Structures` · `Algorithms` · `AI/ML Fundamentals`
-
-</td>
-</tr>
-</table>
-
-<br/>
-
-
-
-## 📈 Contribution Activity
 
 <div align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=paribhoge123&theme=react-dark&hide_border=true&area=true" width="100%"/>
+<img src="https://skillicons.dev/icons?i=js,ts,react,nodejs,express,mongodb,mysql,postgresql,html,css,git,github,py&theme=dark" />
 </div>
 
 <br/>
 
-## 💭 Quote I'm Living By
+## 🕘 git log --career
+
+```bash
+guest@paribhoge123:~$ git log --oneline --graph --decorate
+```
+```
+* a1b2c3d (HEAD -> main) Started internship as Full Stack Developer
+* 9f8e7d6 Deep-diving into DSA — consistency over intensity
+* 5c4b3a2 Explored AI/ML fundamentals for the first time
+* 2d1e0f9 Built first end-to-end MERN project
+* 7b6a5c4 (root-commit) Wrote "Hello, World!" and never looked back
+```
+
+<br/>
+
+## 📊 runtime --stats
 
 <div align="center">
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" />
+
+<img src="https://github-readme-stats.vercel.app/api?username=paribhoge123&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&count_private=true&border_radius=8" height="165"/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=paribhoge123&theme=tokyonight&hide_border=true&background=0D1117&border_radius=8" height="165"/>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=paribhoge123&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&border_radius=8" height="165"/>
+
 </div>
 
 <br/>
 
-## 🤝 Let's Connect
+## 📡 ping --contact
+
+```bash
+guest@paribhoge123:~$ ping contact --all
+```
 
 <div align="center">
 
 <a href="https://www.linkedin.com/in/parikshitabhoge05/" target="_blank">
-  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+  <img src="https://img.shields.io/badge/64_bytes_from-LinkedIn-39FF14?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0D1117" />
 </a>
 <a href="mailto:parikshitabhoge@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  <img src="https://img.shields.io/badge/64_bytes_from-Gmail-39FF14?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0D1117" />
 </a>
 
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=paribhoge123&color=f72585&style=for-the-badge&label=PROFILE+VIEWS" />
+```
+4 packets transmitted, 4 received, 0% packet loss
+```
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer" width="100%"/>
+<br/>
+
+<div align="center">
+
+<img src="https://komarev.com/ghpvc/?username=paribhoge123&color=39FF14&style=for-the-badge&label=CONNECTIONS+ESTABLISHED" />
+
+<br/><br/>
+
+```
+guest@paribhoge123:~$ exit
+process finished with exit code 0 ✓
+```
+
+</div>
